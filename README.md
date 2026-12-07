@@ -4,7 +4,7 @@
  
 # `i'm hannah`
  
-fragments of me, in code ✦
+fragments of me, in code :D
  
 stack: java · python · typescript · javascript · php · c++ · kotlin · react · node · mysql · postgresql · firebase · pytorch · opencv · arduino
  
@@ -12,7 +12,7 @@ stack: java · python · typescript · javascript · php · c++ · kotlin · rea
  
 latest project: **unboxd**
  
-i'm a fourth year computer science student at saint louis university. every project here is something i learned, explored, or challenged myself to understand. basically, small pieces or fragments indeed that show how i grow over time.
+i'm a fourth year computer science student at saint louis university. every project here is something i learned, explored, or challenged myself to understand. basically, fragments that show how i've grown over time.
  
 **miji** is an assistive tool that uses computer vision and ocr to read equations aloud for blind and low-vision kids. **bolt** is a wearable that lets you check your dog's heartbeat from anywhere. but my favorite so far is **unboxd**, a little letterboxd companion that's simple but made purely out of my love for films.
  
