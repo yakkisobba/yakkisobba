@@ -23,7 +23,7 @@ off the keyboard, i run, log too many films, and collect small trinkets that rem
 </td>
 <td width="40%" valign="top">
  
-<img src="./me.jpg" alt="hannah" width="100%">
+<img src="./star.svg" alt="star" width="100%">
  
 </td>
 </tr>
